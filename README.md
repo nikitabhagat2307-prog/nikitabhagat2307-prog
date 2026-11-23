@@ -41,8 +41,6 @@ I'm a sophomore undergraduate at **IIT Gandhinagar**, pursuing a B.Tech in **Com
 <p align="center"> <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=nikitabhagat2307-prog&theme=tokyonight&hide_border=false&date_format=j%20M%5B%20Y%5D" /> </p>
 📈 Live Activity Graph
 <p align="center"> <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=nikitabhagat2307-prog&theme=tokyo-night&hide_border=true&area=true" /> </p>
-🏆 Trophies
-<p align="center"> <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=nikitabhagat2307-prog&theme=tokyonight&no-frame=true&row=1&column=7" /> </p>
 
 ---
 
