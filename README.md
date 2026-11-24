@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Nikita Bhagat</h1>
+<h1 align="center">Hi there, I'm Nikita </h1>
 
 <p align="center">
   <i>Sophomore at IIT Gandhinagar · Computer Science & Engineering · Builder · Learner</i>
