@@ -15,7 +15,7 @@
 I'm a sophomore undergraduate at **IIT Gandhinagar**, pursuing a B.Tech in **Computer Science and Engineering** (batch of 2029).
 
 - 🤝 Member of the **Industrial Relations and Projects (IRP) Council**, where I work on industry outreach and help set up collaborations between companies and students
-- 🧠 Interested in **machine learning, reinforcement learning, and algorithmic trading**
+- 🧠 Interested in **machine learning,agentic ai, reinforcement learning, and algorithmic trading**
 - 🌐 Enjoy building **web apps and real-world products**
 - 📚 Currently sharpening **DSA and core CS fundamentals** 
 - 💬 Ask me about: Python, ML, campus projects, or getting started in tech
