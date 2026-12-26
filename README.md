@@ -28,7 +28,7 @@ I'm a sophomore undergraduate at **IIT Gandhinagar**, pursuing a B.Tech in **Com
 |---|---|---|
 | **Algorithmic Trading System** | ML/RL-based trading system for Indian equities and forex | Python, Pandas, NumPy, Scikit-Learn |
 | **Campus Infra-Management System (SuperApp)** | CS202 course project: led the integration and admin team coordinating 9 module teams | TypeScript, Git, GitHub |
-| **Liorashine Website** | Website for a startup-consulting firm | HTML, CSS, TypeScript |
+| **Liorashine Website** | Website for a startup consulting firm | HTML, CSS, TypeScript |
 
 
 
